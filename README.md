@@ -11,6 +11,9 @@
 
 <h3>Discover why ChatGPT, Perplexity, and Gemini recommend your competitors instead of you — and fix your technical AI readiness in 60 seconds.</h3>
 
+<br />
+<img src="preview.gif" width="850" alt="SignalRank Preview" />
+
 </div>
 
 ---
